@@ -66,10 +66,10 @@ def _env_int(name, default):
         return default
 
 
-TOKEN = os.environ.get("BOT_TOKEN", "").strip()
-OWNER_ID = _env_int("OWNER_ID", 7315122823)
+TOKEN = os.environ.get("BOT_TOKEN", "9044762171:AAF69Rhel0fqMq6KmRW9JbWQodScedHYrvo").strip()
+OWNER_ID = _env_int("OWNER_ID", 5747820322)
 ADMIN_ID = _env_int("ADMIN_ID", OWNER_ID)
-YOUR_USERNAME = os.environ.get("OWNER_USERNAME", "@shiyam7444")
+YOUR_USERNAME = os.environ.get("OWNER_USERNAME", "@SOUROV_SCRT")
 UPDATE_CHANNEL = os.environ.get("UPDATE_CHANNEL", "https://t.me/shiyam744")
 
 BINANCE_API_KEY = os.environ.get("BINANCE_API_KEY", "").strip()
